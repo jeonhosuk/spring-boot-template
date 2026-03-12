@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+db:
+  host195: ENC(uJsTayk4Roz8HrcuXmYLyTptVITqBVVh)
+
+spring:
+  datasource:
+    jdbc-url: jdbc:mariadb://${db.host195}:3306/moduwww?allowMultiQueries=true
+    username: ENC(O5ybN3EukbaO1bT4alauySkS2jfVZiFB)
+    password: ENC(5lkup5hAM0ZYPckuzaKMAd9FfC40tXlA)
+    driver-class-name: org.mariadb.jdbc.Driver
+
+  lifecycle:
+    timeout-per-shutdown-phase: 30s
+
+logging:
+  level:
+    labs.api: DEBUG
